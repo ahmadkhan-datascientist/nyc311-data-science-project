@@ -1,0 +1,14 @@
+{
+  "rows_before": 49994,
+  "rows_after": 49948,
+  "duplicate_unique_keys_removed": 0,
+  "invalid_created_dates_removed": 0,
+  "negative_resolution_durations_removed": 46,
+  "missing_resolution_targets_removed": 0,
+  "invalid_coordinate_rows_flagged": 0,
+  "missing_cells_before": 3351,
+  "missing_cells_after": 3270,
+  "retained_row_rate": 0.9990798895867504,
+  "missing_percentage_before": 0.5585670280433652,
+  "missing_percentage_after": 0.46762919150201926
+}

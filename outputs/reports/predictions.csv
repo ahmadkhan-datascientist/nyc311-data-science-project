@@ -1,0 +1,6 @@
+unique_key,created_date,complaint_type,descriptor,agency,agency_name,borough,open_data_channel_type,incident_zip,status,latitude,longitude,complaint_hour,complaint_dow,is_weekend,predicted_resolution_hours
+9999991,2026-11-26 10:00:00,Noise - Street/Sidewalk,Loud Music/Party,NYPD,New York City Police Department,MANHATTAN,MOBILE,10001,Open,40.7128,-74.006,10,3,0,3.3872222222222224
+9999992,2026-11-26 11:30:00,Blocked Driveway,No Access,NYPD,New York City Police Department,BROOKLYN,PHONE,11201,Open,40.6782,-73.9442,11,3,0,3.3872222222222224
+9999993,2026-11-26 14:00:00,HEAT/HOT WATER,No Heat,HPD,Department of Housing Preservation and Development,BRONX,ONLINE,10451,Open,40.8448,-73.8648,14,3,0,3.3872222222222224
+9999994,2026-11-26 16:15:00,Street Condition,Pothole,DOT,Department of Transportation,QUEENS,MOBILE,11368,Open,40.7282,-73.7949,16,3,0,3.3872222222222224
+9999995,2026-11-26 18:45:00,Water System,Leak,DEP,Department of Environmental Protection,STATEN ISLAND,PHONE,10301,Open,40.5795,-74.1502,18,3,0,3.3872222222222224

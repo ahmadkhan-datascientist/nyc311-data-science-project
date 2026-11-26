@@ -1,0 +1,11 @@
+{
+  "selected_model": "Dummy median baseline",
+  "target": "resolution_hours",
+  "split": "chronological: earliest 80% train, latest 20% test",
+  "excluded_leakage_columns": [
+    "closed_date",
+    "resolution_hours"
+  ],
+  "test_rows": 9990,
+  "training_rows": 39958
+}
