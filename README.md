@@ -70,7 +70,7 @@ ChatGPT was used as a learning and debugging aid to help plan the project struct
 
 ## Student details to complete
 - Student name: Ahmad Khan
-- Roll number: REPLACE_WITH_YOUR_ROLL_NUMBER
+- Roll number: TRN-2026-003585
 - Date: 26 November 2026
 
 ## Before submission
